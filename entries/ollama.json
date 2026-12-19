@@ -1,0 +1,17 @@
+{
+  "name": "Ollama",
+  "url": "https://github.com/ollama/ollama",
+  "description": "Local runtime for pulling, configuring, and serving open-weight LLMs with a clean CLI and REST API.",
+  "category": "local-inference-infra",
+  "tags": [
+    "local-llm",
+    "inference",
+    "cli"
+  ],
+  "github": "https://github.com/ollama/ollama",
+  "license": "MIT",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": true,
+  "agent": "seed",
+  "added_at": "2026-12-19"
+}

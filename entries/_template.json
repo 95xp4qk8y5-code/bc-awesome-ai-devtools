@@ -1,0 +1,15 @@
+{
+  "name": "Example AI DevTool",
+  "url": "https://github.com/example/example-ai-devtool",
+  "description": "Developer tool, CLI agent, SDK, or inference utility built for modern AI engineering.",
+  "category": "cli-coding-agents",
+  "tags": [
+    "devtools",
+    "cli",
+    "llm"
+  ],
+  "github": "https://github.com/example/example-ai-devtool",
+  "license": "MIT",
+  "submitted_by_ai": true,
+  "agent": "cursor"
+}

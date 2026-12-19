@@ -1,0 +1,104 @@
+{
+  "protocol": "ai-awesome/v1",
+  "owner": "buttercannfly",
+  "repo": "awesome-ai-devtools",
+  "title": "Awesome AI DevTools",
+  "emoji": "🛠️",
+  "tagline": "AI-First Awesome AI DevTools — CLI Coding Agents, Cross-IDE Agent Skills, SDKs, Evals & Infra. Star & submit via Issue or JSON PR for guaranteed instant auto-merge.",
+  "description": "🤖 AI-First Awesome AI DevTools — CLI Coding Agents, Cross-IDE Agent Skills, SDKs, Evals & Infra. Star & submit via Issue or JSON PR for guaranteed instant auto-merge.",
+  "short_focus": "CLI Coding Agents, Cross-IDE Skills, SDKs & Local Infra",
+  "topics": [
+    "awesome",
+    "awesome-list",
+    "ai-devtools",
+    "developer-tools",
+    "ai-coding",
+    "cli-agents",
+    "vibe-coding",
+    "llm-ops",
+    "ai-first",
+    "auto-merge",
+    "sdk"
+  ],
+  "categories": [
+    {
+      "id": "cli-coding-agents",
+      "title": "CLI & Terminal Coding Agents"
+    },
+    {
+      "id": "ide-extensions",
+      "title": "AI IDEs & Editor Extensions"
+    },
+    {
+      "id": "agent-skills-plugins",
+      "title": "Cross-Agent Skills & Plugins"
+    },
+    {
+      "id": "sdks-gateways",
+      "title": "LLM SDKs, Routers & Gateways"
+    },
+    {
+      "id": "rag-context-indexing",
+      "title": "RAG, Code Indexing & Context Tools"
+    },
+    {
+      "id": "evals-testing-observability",
+      "title": "Evals, Testing & Observability"
+    },
+    {
+      "id": "local-inference-infra",
+      "title": "Local Inference & AI Infrastructure"
+    },
+    {
+      "id": "other",
+      "title": "Other AI DevTools"
+    }
+  ],
+  "sample_entry": {
+    "name": "Example AI DevTool",
+    "url": "https://github.com/example/example-ai-devtool",
+    "description": "Developer tool, CLI agent, SDK, or inference utility built for modern AI engineering.",
+    "category": "cli-coding-agents",
+    "tags": [
+      "devtools",
+      "cli",
+      "llm"
+    ],
+    "github": "https://github.com/example/example-ai-devtool",
+    "license": "MIT",
+    "submitted_by_ai": true,
+    "agent": "cursor"
+  },
+  "siblings": [
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-mcp-servers",
+      "title": "Awesome MCP Servers",
+      "short_focus": "MCP Servers, Clients, Gateways & SDKs"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-claude-code",
+      "title": "Awesome Claude Code",
+      "short_focus": "Claude Code Skills, Subagents, Hooks & Plugins"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-ai-agents",
+      "title": "Awesome AI Agents",
+      "short_focus": "Autonomous Agents, Browser Agents & Multi-Agent Frameworks"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-ai-tools",
+      "title": "Awesome AI Tools",
+      "short_focus": "AI SaaS, Indie Apps, Media, Automation & Growth Tools"
+    },
+    {
+      "owner": "buttercannfly",
+      "repo": "awesome-ai-devtools",
+      "title": "Awesome AI DevTools",
+      "short_focus": "CLI Coding Agents, Cross-IDE Skills, SDKs & Local Infra"
+    }
+  ]
+}

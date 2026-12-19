@@ -1,0 +1,17 @@
+{
+  "name": "Gemini CLI",
+  "url": "https://github.com/google-gemini/gemini-cli",
+  "description": "Open-source terminal AI agent bringing Google Gemini directly into developer shells with built-in tools and MCP support.",
+  "category": "cli-coding-agents",
+  "tags": [
+    "cli",
+    "gemini",
+    "mcp"
+  ],
+  "github": "https://github.com/google-gemini/gemini-cli",
+  "license": "Apache-2.0",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": true,
+  "agent": "seed",
+  "added_at": "2026-12-19"
+}

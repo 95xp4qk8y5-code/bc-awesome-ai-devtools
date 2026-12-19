@@ -1,0 +1,17 @@
+{
+  "name": "Aider",
+  "url": "https://github.com/Aider-AI/aider",
+  "description": "Terminal-based AI pair programming tool that edits code in local git repositories with automatic commits.",
+  "category": "cli-coding-agents",
+  "tags": [
+    "cli",
+    "git",
+    "pair-programming"
+  ],
+  "github": "https://github.com/Aider-AI/aider",
+  "license": "Apache-2.0",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": true,
+  "agent": "seed",
+  "added_at": "2026-12-19"
+}

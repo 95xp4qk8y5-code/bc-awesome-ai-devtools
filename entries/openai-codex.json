@@ -1,0 +1,17 @@
+{
+  "name": "OpenAI Codex CLI",
+  "url": "https://github.com/openai/codex",
+  "description": "Lightweight coding agent from OpenAI that runs directly in your terminal to read, edit, and execute code.",
+  "category": "cli-coding-agents",
+  "tags": [
+    "cli",
+    "coding-agent",
+    "rust"
+  ],
+  "github": "https://github.com/openai/codex",
+  "license": "Apache-2.0",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": true,
+  "agent": "seed",
+  "added_at": "2026-12-19"
+}
