@@ -1,0 +1,21 @@
+{
+  "name": "Codex Desktop Linux",
+  "url": "https://github.com/ilysenko/codex-desktop-linux",
+  "description": "Unofficial ChatGPT desktop app for Linux (formerly the Codex app), built locally from OpenAI’s official macOS app. Includes Chat, Work, and Codex. Packages for Debian/Ubuntu (.deb), Fedora/openSUSE (.rpm), Arch...",
+  "category": "cli-coding-agents",
+  "tags": [
+    "ai-coding",
+    "appimage",
+    "archlinux",
+    "chatgpt"
+  ],
+  "github": "https://github.com/ilysenko/codex-desktop-linux",
+  "license": "MIT",
+  "stars": 3972,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

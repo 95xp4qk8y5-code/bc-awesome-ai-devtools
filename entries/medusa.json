@@ -1,0 +1,20 @@
+{
+  "name": "medusa",
+  "url": "https://github.com/medusajs/medusa",
+  "description": "The world's most flexible commerce platform for agents and developers",
+  "category": "other",
+  "tags": [
+    "ai-coding",
+    "ai-tools",
+    "commerce",
+    "e-commerce"
+  ],
+  "github": "https://github.com/medusajs/medusa",
+  "stars": 37768,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

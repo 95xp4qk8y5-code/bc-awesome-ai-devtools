@@ -1,0 +1,21 @@
+{
+  "name": "hoprig",
+  "url": "https://github.com/allswebtech/hoprig",
+  "description": "Hoprig sets up and keeps Claude Code and OpenCode on any computer or server, syncs projects through GitHub, and runs it all from one dashboard, also on a phone.",
+  "category": "cli-coding-agents",
+  "tags": [
+    "agent-skills",
+    "ai-coding",
+    "claude",
+    "claude-code"
+  ],
+  "github": "https://github.com/allswebtech/hoprig",
+  "license": "Apache-2.0",
+  "stars": 1184,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

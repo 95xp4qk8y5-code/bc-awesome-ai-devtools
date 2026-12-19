@@ -1,0 +1,21 @@
+{
+  "name": "Morph Code",
+  "url": "https://github.com/anymorph-ai/morph-code",
+  "description": "Native macOS SwiftUI + pure-Go coding agent studio with built-in Live Web Preview, Git worktrees, PTY terminal, and Antigravity (agy) / Claude Code / Codex / OpenAI-compatible support.",
+  "category": "cli-coding-agents",
+  "tags": [
+    "agent",
+    "ai-coding",
+    "claude",
+    "claude-code"
+  ],
+  "github": "https://github.com/anymorph-ai/morph-code",
+  "license": "MIT",
+  "stars": 4066,
+  "language": "Swift",
+  "pushed_at": "2026-12-11",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

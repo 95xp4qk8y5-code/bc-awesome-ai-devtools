@@ -1,0 +1,21 @@
+{
+  "name": "Gpt With Taste",
+  "url": "https://github.com/NB-Corp/gpt-with-taste",
+  "description": "Open-source prompts & turn reminders that get a straight answer from GPT-6.2 — for Codex CLI, Cursor, Claude Code, Grok Build, Kiki, and 7 more coding tools.",
+  "category": "cli-coding-agents",
+  "tags": [
+    "agent-harness",
+    "agents-md",
+    "ai-agents",
+    "ai-coding"
+  ],
+  "github": "https://github.com/NB-Corp/gpt-with-taste",
+  "license": "MIT",
+  "stars": 1181,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

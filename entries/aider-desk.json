@@ -1,0 +1,21 @@
+{
+  "name": "Aider Desk",
+  "url": "https://github.com/magiksoft/aider-desk",
+  "description": "Platform for AI-powered software engineers",
+  "category": "cli-coding-agents",
+  "tags": [
+    "ai",
+    "ai-coding",
+    "ai-coding-tools",
+    "ai-developer-tools"
+  ],
+  "github": "https://github.com/magiksoft/aider-desk",
+  "license": "Apache-2.0",
+  "stars": 1502,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

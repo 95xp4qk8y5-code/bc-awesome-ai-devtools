@@ -1,0 +1,20 @@
+{
+  "name": "Jcodemunch Mcp",
+  "url": "https://github.com/jgravelle/jcodemunch-mcp",
+  "description": "Symbol-level code retrieval for AI agents: fetch the function you need, not the whole file. Runs locally. 96.2% fewer tokens per lookup on average than grep-and-read on our 15-lookup benchmark. Works with Claude...",
+  "category": "cli-coding-agents",
+  "tags": [
+    "ai-coding",
+    "ast",
+    "claude",
+    "claude-code"
+  ],
+  "github": "https://github.com/jgravelle/jcodemunch-mcp",
+  "stars": 2914,
+  "language": "Python",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Loop Engineering Orange Book",
+  "url": "https://github.com/alchaincyf/loop-engineering-orange-book",
+  "description": "别再问我什么是 Loop Engineering — 橙皮书系列。A plain-language guide to loop engineering (中文 + English PDF). Free.",
+  "category": "ide-extensions",
+  "tags": [
+    "agentic-coding",
+    "ai-agents",
+    "ai-coding",
+    "ebook"
+  ],
+  "github": "https://github.com/alchaincyf/loop-engineering-orange-book",
+  "stars": 1149,
+  "pushed_at": "2026-12-08",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

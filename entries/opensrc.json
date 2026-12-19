@@ -1,0 +1,21 @@
+{
+  "name": "opensrc",
+  "url": "https://github.com/vercel-labs/opensrc",
+  "description": "Fetch source code for npm packages to give AI coding agents deeper context",
+  "category": "cli-coding-agents",
+  "tags": [
+    "ai",
+    "ai-coding",
+    "cli",
+    "coding-agents"
+  ],
+  "github": "https://github.com/vercel-labs/opensrc",
+  "license": "Apache-2.0",
+  "stars": 3058,
+  "language": "Rust",
+  "pushed_at": "2026-09-16",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

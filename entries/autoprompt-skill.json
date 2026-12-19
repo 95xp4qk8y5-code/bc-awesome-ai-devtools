@@ -1,0 +1,21 @@
+{
+  "name": "Autoprompt Skill",
+  "url": "https://github.com/Spielewoy/autoprompt-skill",
+  "description": "Autoprompt is a coding-agent skill that cuts failures by 45% on agentic coding tasks.",
+  "category": "cli-coding-agents",
+  "tags": [
+    "agent-orchestration",
+    "agent-skills",
+    "agentic-workflows",
+    "ai-agents"
+  ],
+  "github": "https://github.com/Spielewoy/autoprompt-skill",
+  "license": "MIT",
+  "stars": 1286,
+  "language": "JavaScript",
+  "pushed_at": "2026-10-04",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

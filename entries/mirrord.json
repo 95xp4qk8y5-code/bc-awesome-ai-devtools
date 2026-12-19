@@ -1,0 +1,21 @@
+{
+  "name": "mirrord",
+  "url": "https://github.com/metalbear-co/mirrord",
+  "description": "Run any process, on your machine or in an AI agent's environment, as if it were a pod in your Kubernetes cluster: real env vars, DNS, network, traffic.",
+  "category": "cli-coding-agents",
+  "tags": [
+    "agent-skills",
+    "ai-agents",
+    "ai-coding",
+    "api"
+  ],
+  "github": "https://github.com/metalbear-co/mirrord",
+  "license": "MIT",
+  "stars": 5465,
+  "language": "Rust",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

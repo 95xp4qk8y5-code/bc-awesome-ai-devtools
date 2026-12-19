@@ -1,0 +1,21 @@
+{
+  "name": "kilocode",
+  "url": "https://github.com/Kilo-Org/kilocode",
+  "description": "Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source coding agent.",
+  "category": "cli-coding-agents",
+  "tags": [
+    "ai",
+    "ai-age",
+    "ai-coding",
+    "ai-developer-tools"
+  ],
+  "github": "https://github.com/Kilo-Org/kilocode",
+  "license": "MIT",
+  "stars": 28341,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

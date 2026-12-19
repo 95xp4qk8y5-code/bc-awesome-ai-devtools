@@ -1,0 +1,21 @@
+{
+  "name": "Loop Engineering",
+  "url": "https://github.com/cobusgreyling/loop-engineering",
+  "description": "Practical patterns, starters & CLI tools for loop engineering with AI coding agents. Design systems that prompt and orchestrate agents (inspired by Addy Osmani and Boris Cherny). Includes loop-audit, loop-init,...",
+  "category": "cli-coding-agents",
+  "tags": [
+    "agentic-ai",
+    "ai-agents",
+    "ai-coding",
+    "anthropic"
+  ],
+  "github": "https://github.com/cobusgreyling/loop-engineering",
+  "license": "MIT",
+  "stars": 11938,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

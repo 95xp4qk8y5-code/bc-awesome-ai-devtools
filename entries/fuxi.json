@@ -1,0 +1,20 @@
+{
+  "name": "Fuxi",
+  "url": "https://github.com/fuxicodex/Fuxi",
+  "description": "FuXi is a fast, self-contained AI coding agent that lives in your terminal — edit code, run commands, and drive tools, with cost-aware routing across LLM providers.",
+  "category": "cli-coding-agents",
+  "tags": [
+    "agent",
+    "ai",
+    "ai-agent",
+    "ai-coding"
+  ],
+  "github": "https://github.com/fuxicodex/Fuxi",
+  "stars": 3035,
+  "language": "Python",
+  "pushed_at": "2026-11-24",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

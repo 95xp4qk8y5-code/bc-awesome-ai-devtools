@@ -1,0 +1,20 @@
+{
+  "name": "Ai Coding Guide",
+  "url": "https://github.com/stormzhang/ai-coding-guide",
+  "description": "「可能是全网最全的」 面向小白的 AI 编程 CLI 中文教程：Claude Code + Codex 92 篇精修",
+  "category": "cli-coding-agents",
+  "tags": [
+    "agent",
+    "ai-coding",
+    "anthropic",
+    "chinese-tutorial"
+  ],
+  "github": "https://github.com/stormzhang/ai-coding-guide",
+  "license": "MIT",
+  "stars": 2137,
+  "pushed_at": "2026-09-02",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

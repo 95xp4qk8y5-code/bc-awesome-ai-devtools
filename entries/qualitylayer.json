@@ -1,0 +1,20 @@
+{
+  "name": "qualitylayer",
+  "url": "https://github.com/maxritter/qualitylayer",
+  "description": "Plan, implement and verify software with your favorite coding agents. Work in the App or browser, or in your own terminal, IDE or agent app.",
+  "category": "cli-coding-agents",
+  "tags": [
+    "agent-skills",
+    "agentic-engineering",
+    "ai-coding",
+    "claude-code"
+  ],
+  "github": "https://github.com/maxritter/qualitylayer",
+  "stars": 2186,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

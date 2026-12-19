@@ -1,0 +1,21 @@
+{
+  "name": "Codex Host",
+  "url": "https://github.com/BytePioneer-AI/codex-host",
+  "description": "Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex 级简洁体验：跨 Harness 委派 · 多 Agent 群聊 · 跨机器协作。",
+  "category": "cli-coding-agents",
+  "tags": [
+    "agent-orchestration",
+    "ai-coding",
+    "antigravity",
+    "claude-code"
+  ],
+  "github": "https://github.com/BytePioneer-AI/codex-host",
+  "license": "LGPL-3.0",
+  "stars": 4263,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

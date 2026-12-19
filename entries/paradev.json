@@ -1,0 +1,21 @@
+{
+  "name": "Paradev",
+  "url": "https://github.com/ParadevAI/Paradev",
+  "description": "Paradev is an open-source Codex App and Conductor alternative. Orchestrate an army coding agents in parallel with your own subscriptions.",
+  "category": "cli-coding-agents",
+  "tags": [
+    "ade",
+    "agent",
+    "agent-orchestration",
+    "ai-agents"
+  ],
+  "github": "https://github.com/ParadevAI/Paradev",
+  "license": "MIT",
+  "stars": 17547,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

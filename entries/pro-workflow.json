@@ -1,0 +1,20 @@
+{
+  "name": "Pro Workflow",
+  "url": "https://github.com/rohitg00/pro-workflow",
+  "description": "Claude Code learns from your corrections: self-correcting memory that compounds over 50+ sessions. Context engineering, parallel worktrees, agent teams, and 17 battle-tested skills.",
+  "category": "cli-coding-agents",
+  "tags": [
+    "agent-orchestration",
+    "ai-agents",
+    "ai-coding",
+    "ai-workflow"
+  ],
+  "github": "https://github.com/rohitg00/pro-workflow",
+  "stars": 2994,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-12",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

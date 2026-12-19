@@ -1,0 +1,21 @@
+{
+  "name": "codingplan",
+  "url": "https://github.com/wmpeng/codingplan",
+  "description": "国内主流 AI 平台的 Coding Plan对比：Claude Code、Codex、Cursor、Antigravity、GitHub Copilot、OpenCode、Command Code、DeepSeek、智谱、Kimi、MiniMax、阿里云百炼、字节火山方舟、百度千帆 | LLM Coding Subscription & API Pricing Comparison",
+  "category": "cli-coding-agents",
+  "tags": [
+    "ai-coding",
+    "antigravity",
+    "claude-code",
+    "codex"
+  ],
+  "github": "https://github.com/wmpeng/codingplan",
+  "license": "MIT",
+  "stars": 1422,
+  "language": "HTML",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

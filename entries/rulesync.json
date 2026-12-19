@@ -1,0 +1,21 @@
+{
+  "name": "rulesync",
+  "url": "https://github.com/dyoshikawa/rulesync",
+  "description": "A Utility CLI for AI Coding Agents",
+  "category": "cli-coding-agents",
+  "tags": [
+    "ai",
+    "ai-agents",
+    "ai-coding",
+    "llm"
+  ],
+  "github": "https://github.com/dyoshikawa/rulesync",
+  "license": "MIT",
+  "stars": 1743,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

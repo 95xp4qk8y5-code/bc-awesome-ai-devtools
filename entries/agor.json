@@ -1,0 +1,20 @@
+{
+  "name": "agor",
+  "url": "https://github.com/preset-io/agor",
+  "description": "Multiplayer AI: Bring your team and agents together",
+  "category": "cli-coding-agents",
+  "tags": [
+    "agent-orchestration",
+    "agentic",
+    "ai-agents",
+    "ai-coding"
+  ],
+  "github": "https://github.com/preset-io/agor",
+  "stars": 1516,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

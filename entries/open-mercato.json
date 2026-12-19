@@ -1,0 +1,21 @@
+{
+  "name": "Open Mercato",
+  "url": "https://github.com/open-mercato/open-mercato",
+  "description": "The AI-Engineering Foundation Framework for business apps: open-source TypeScript, with multi-tenancy, RBAC, events and domain modules already decided as conventions and specs, so Cursor, Claude Code and Codex build...",
+  "category": "cli-coding-agents",
+  "tags": [
+    "admin-panel",
+    "agentic",
+    "ai-agents",
+    "ai-coding"
+  ],
+  "github": "https://github.com/open-mercato/open-mercato",
+  "license": "MIT",
+  "stars": 2037,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

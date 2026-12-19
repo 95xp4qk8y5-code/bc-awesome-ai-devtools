@@ -1,0 +1,21 @@
+{
+  "name": "My Git",
+  "url": "https://github.com/xirong/my-git",
+  "description": "Git as the control plane for AI-native software engineering | AI Native 软件工程的 Git 变更控制手册",
+  "category": "local-inference-infra",
+  "tags": [
+    "ai-coding",
+    "ai-native-development",
+    "git",
+    "git-flow"
+  ],
+  "github": "https://github.com/xirong/my-git",
+  "license": "MIT",
+  "stars": 7403,
+  "language": "HTML",
+  "pushed_at": "2026-09-09",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

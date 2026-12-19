@@ -1,0 +1,20 @@
+{
+  "name": "python",
+  "url": "https://github.com/flypythoncom/python",
+  "description": "Open-source Python challenge courses — your AI coding agent teaches, verify.py decides when you're done.",
+  "category": "cli-coding-agents",
+  "tags": [
+    "ai-agents",
+    "ai-coding",
+    "claude-code",
+    "codex"
+  ],
+  "github": "https://github.com/flypythoncom/python",
+  "stars": 4233,
+  "language": "Python",
+  "pushed_at": "2026-11-10",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Parallel Code",
+  "url": "https://github.com/johannesjo/parallel-code",
+  "description": "Run Claude Code, Codex, Copilot and other agent CLIs in parallel worktrees, then check what each one did before you merge.",
+  "category": "cli-coding-agents",
+  "tags": [
+    "ai-agents",
+    "ai-coding",
+    "ai-tools",
+    "claude-code"
+  ],
+  "github": "https://github.com/johannesjo/parallel-code",
+  "license": "MIT",
+  "stars": 1129,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

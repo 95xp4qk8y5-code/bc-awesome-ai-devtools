@@ -1,0 +1,21 @@
+{
+  "name": "Ai Devkit",
+  "url": "https://github.com/codeaholicguy/ai-devkit",
+  "description": "The control plane for AI coding agents.",
+  "category": "cli-coding-agents",
+  "tags": [
+    "agent-framework",
+    "agent-skills",
+    "ai",
+    "ai-agents"
+  ],
+  "github": "https://github.com/codeaholicguy/ai-devkit",
+  "license": "Apache-2.0",
+  "stars": 1681,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-13",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

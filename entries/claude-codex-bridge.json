@@ -1,0 +1,20 @@
+{
+  "name": "Claude Codex Bridge",
+  "url": "https://github.com/SeemSeam/claude_codex_bridge",
+  "description": "Visible multi-agent CLI workspace for mixing Codex, Claude, Gemini, Kimi, Qwen, Cursor, Copilot, Pi, OpenCode, and other AI coding agents",
+  "category": "cli-coding-agents",
+  "tags": [
+    "ai-coding",
+    "ai-collaboration",
+    "antigravity",
+    "claude-code"
+  ],
+  "github": "https://github.com/SeemSeam/claude_codex_bridge",
+  "stars": 3652,
+  "language": "Python",
+  "pushed_at": "2026-12-06",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

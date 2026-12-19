@@ -1,0 +1,21 @@
+{
+  "name": "Paritok 4b V1",
+  "url": "https://github.com/Paritok-official/paritok-4b-v1",
+  "description": "Non-destructive compression gateway for AI coding agents. Cuts token bills 25% on turn 1 to past 85% in long or saturated sessions, and fits ~3× more turns in the same context window. Powered by our open-source...",
+  "category": "sdks-gateways",
+  "tags": [
+    "agentic-coding",
+    "ai",
+    "ai-agents",
+    "ai-coding"
+  ],
+  "github": "https://github.com/Paritok-official/paritok-4b-v1",
+  "license": "Apache-2.0",
+  "stars": 1419,
+  "language": "Python",
+  "pushed_at": "2026-11-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

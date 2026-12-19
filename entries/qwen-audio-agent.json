@@ -1,0 +1,21 @@
+{
+  "name": "Qwen Audio Agent",
+  "url": "https://github.com/QwenAudio/qwen-audio-agent",
+  "description": "A realtime voice runtime that keeps Agents talking, working, and present. Real-time Voice Runtime for AI Agents",
+  "category": "cli-coding-agents",
+  "tags": [
+    "acp",
+    "agent",
+    "agentic-ai",
+    "ai-coding"
+  ],
+  "github": "https://github.com/QwenAudio/qwen-audio-agent",
+  "license": "Apache-2.0",
+  "stars": 3408,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

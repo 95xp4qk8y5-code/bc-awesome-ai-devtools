@@ -1,0 +1,21 @@
+{
+  "name": "phonebox",
+  "url": "https://github.com/ersinkoc/phonebox",
+  "description": "Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and automation, in 25...",
+  "category": "cli-coding-agents",
+  "tags": [
+    "ai-coding",
+    "android",
+    "claude-code",
+    "codex"
+  ],
+  "github": "https://github.com/ersinkoc/phonebox",
+  "license": "MIT",
+  "stars": 18277,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

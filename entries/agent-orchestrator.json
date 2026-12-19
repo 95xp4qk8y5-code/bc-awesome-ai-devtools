@@ -1,0 +1,21 @@
+{
+  "name": "Agent Orchestrator",
+  "url": "https://github.com/OrchestratorInc/agent-orchestrator",
+  "description": "Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone & Android apps. Supports Claude Code, Codex & 35+ coding agents.",
+  "category": "cli-coding-agents",
+  "tags": [
+    "agent-fleet",
+    "agent-ide",
+    "agent-orchestration",
+    "agent-swarm"
+  ],
+  "github": "https://github.com/OrchestratorInc/agent-orchestrator",
+  "license": "Apache-2.0",
+  "stars": 16005,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

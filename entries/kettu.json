@@ -1,0 +1,21 @@
+{
+  "name": "Kettu",
+  "url": "https://github.com/KettuAI/Kettu",
+  "description": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
+  "category": "cli-coding-agents",
+  "tags": [
+    "agent-client-protocol",
+    "agentic-coding",
+    "ai-agents",
+    "ai-coding"
+  ],
+  "github": "https://github.com/KettuAI/Kettu",
+  "license": "AGPL-3.0",
+  "stars": 1505,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

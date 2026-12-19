@@ -1,0 +1,21 @@
+{
+  "name": "ohmygame",
+  "url": "https://github.com/WhiteTowerAI/ohmygame",
+  "description": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas. Bring your own key.",
+  "category": "other",
+  "tags": [
+    "ai-coding",
+    "ai-coding-agent",
+    "ai-game-design",
+    "ai-game-dev"
+  ],
+  "github": "https://github.com/WhiteTowerAI/ohmygame",
+  "license": "Apache-2.0",
+  "stars": 6526,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

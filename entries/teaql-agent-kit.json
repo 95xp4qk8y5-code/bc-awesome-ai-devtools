@@ -1,0 +1,21 @@
+{
+  "name": "Teaql Agent Kit",
+  "url": "https://github.com/teaql/teaql-agent-kit",
+  "description": "A model-driven harness for AI coding agents: semantic modeling, app generation, progressive API Assist and evidence-based verification.",
+  "category": "sdks-gateways",
+  "tags": [
+    "agentic-coding",
+    "ai-agents",
+    "ai-coding",
+    "ai-native"
+  ],
+  "github": "https://github.com/teaql/teaql-agent-kit",
+  "license": "MIT",
+  "stars": 2832,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-12",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

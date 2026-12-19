@@ -1,0 +1,21 @@
+{
+  "name": "VaRest",
+  "url": "https://github.com/ufna/VaRest",
+  "description": "AI-friendly C++ networking for Unreal Engine since 2014. HTTP, JSON, WebSocket, Socket.IO, WebRTC, offline queue and an in-editor Network Inspector. UE 5.9 preview, UE6 and Verse experiments.",
+  "category": "ide-extensions",
+  "tags": [
+    "ai-coding",
+    "cpp",
+    "json",
+    "mcp"
+  ],
+  "github": "https://github.com/ufna/VaRest",
+  "license": "MIT",
+  "stars": 1128,
+  "language": "C++",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

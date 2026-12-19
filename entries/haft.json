@@ -1,0 +1,20 @@
+{
+  "name": "haft",
+  "url": "https://github.com/m0n0x41d/haft",
+  "description": "Engineering decisions engine that know when they're stale. Frame, compare, decide — with evidence decay and parity enforcement. For Claude Code, Cursor, Gemini CLI, Codex and more.",
+  "category": "cli-coding-agents",
+  "tags": [
+    "ai-agents",
+    "ai-coding",
+    "anthropic",
+    "claude"
+  ],
+  "github": "https://github.com/m0n0x41d/haft",
+  "stars": 1407,
+  "language": "Go",
+  "pushed_at": "2026-09-28",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

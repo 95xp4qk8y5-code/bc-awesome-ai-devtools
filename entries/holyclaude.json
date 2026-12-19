@@ -1,0 +1,21 @@
+{
+  "name": "HolyClaude",
+  "url": "https://github.com/CoderLuii/HolyClaude",
+  "description": "AI coding workstation: Claude Code + web UI + 8 AI CLIs + headless browser + 50+ tools",
+  "category": "other",
+  "tags": [
+    "ai",
+    "ai-coding",
+    "anthropic",
+    "claude"
+  ],
+  "github": "https://github.com/CoderLuii/HolyClaude",
+  "license": "MIT",
+  "stars": 2698,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-13",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

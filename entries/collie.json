@@ -1,0 +1,21 @@
+{
+  "name": "collie",
+  "url": "https://github.com/AltanS/collie",
+  "description": "Herdr and Rex mobile app for Android and iPhone. ColliePWA shows Claude Code, Codex, OpenCode or pi on your phone: read the chat or the screen, reply by text or voice, get push alerts. Self-hosted PWA, no account, no...",
+  "category": "cli-coding-agents",
+  "tags": [
+    "agent-orchestration",
+    "ai",
+    "ai-agents",
+    "ai-coding"
+  ],
+  "github": "https://github.com/AltanS/collie",
+  "license": "MIT",
+  "stars": 1773,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

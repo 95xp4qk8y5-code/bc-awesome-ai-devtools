@@ -1,0 +1,20 @@
+{
+  "name": "superplane",
+  "url": "https://github.com/superplanehq/superplane",
+  "description": "Open Source workflow engine for building your own software factory.",
+  "category": "local-inference-infra",
+  "tags": [
+    "agent-orchestration",
+    "agentic-workflows",
+    "ai-agents",
+    "ai-coding"
+  ],
+  "github": "https://github.com/superplanehq/superplane",
+  "stars": 10598,
+  "language": "Go",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

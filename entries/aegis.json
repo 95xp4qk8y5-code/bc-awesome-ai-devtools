@@ -1,0 +1,21 @@
+{
+  "name": "Aegis",
+  "url": "https://github.com/GanyuanRan/Aegis",
+  "description": "Make AI coding agents architecture-aware: baseline-first, evidence-verified, drift-checked, and safe across long tasks.",
+  "category": "cli-coding-agents",
+  "tags": [
+    "agent-skills",
+    "ai-agents",
+    "ai-coding",
+    "architecture-driven-deve"
+  ],
+  "github": "https://github.com/GanyuanRan/Aegis",
+  "license": "MIT",
+  "stars": 1464,
+  "language": "Python",
+  "pushed_at": "2026-12-17",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

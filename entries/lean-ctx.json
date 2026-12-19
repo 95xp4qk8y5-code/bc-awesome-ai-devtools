@@ -1,0 +1,21 @@
+{
+  "name": "Lean Ctx",
+  "url": "https://github.com/yvgude/lean-ctx",
+  "description": "LeanCTX is the Context Gateway for AI Systems. Select task-relevant context, apply supported controls, connect local knowledge and inspect recorded evidence. Open-source Engine: CLI, MCP, hooks and supported proxy paths.",
+  "category": "cli-coding-agents",
+  "tags": [
+    "agentic-coding",
+    "ai",
+    "ai-agents",
+    "ai-coding"
+  ],
+  "github": "https://github.com/yvgude/lean-ctx",
+  "license": "Apache-2.0",
+  "stars": 3992,
+  "language": "Rust",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

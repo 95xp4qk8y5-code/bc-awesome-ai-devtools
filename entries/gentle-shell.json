@@ -1,0 +1,21 @@
+{
+  "name": "Gentle Shell",
+  "url": "https://github.com/Gentleman-Programming/gentle-shell",
+  "description": "Gentle Shell is a Pi-native workspace for AI-assisted development, bringing parallel coding agents, live tasks, Git diffs, persistent memory, and permission controls into one terminal interface. Powered by Gentle AI...",
+  "category": "cli-coding-agents",
+  "tags": [
+    "agent-harness",
+    "agent-skills",
+    "ai-agents",
+    "ai-coding"
+  ],
+  "github": "https://github.com/Gentleman-Programming/gentle-shell",
+  "license": "MIT",
+  "stars": 3495,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

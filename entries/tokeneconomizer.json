@@ -1,0 +1,21 @@
+{
+  "name": "TokenEconomizer",
+  "url": "https://github.com/microsoft/TokenEconomizer",
+  "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
+  "category": "cli-coding-agents",
+  "tags": [
+    "agentic-ai",
+    "agentic-coding",
+    "ai-coding",
+    "ai-coding-assistant"
+  ],
+  "github": "https://github.com/microsoft/TokenEconomizer",
+  "license": "MIT",
+  "stars": 9474,
+  "language": "Python",
+  "pushed_at": "2026-12-18",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "CodeNomad",
+  "url": "https://github.com/NeuralNomadsAI/CodeNomad",
+  "description": "The Native Rust OpenCode Client for Developers",
+  "category": "other",
+  "tags": [
+    "agentic-coding",
+    "ai",
+    "ai-coding",
+    "coding-agent"
+  ],
+  "github": "https://github.com/NeuralNomadsAI/CodeNomad",
+  "license": "MIT",
+  "stars": 2711,
+  "language": "Rust",
+  "pushed_at": "2026-12-19",
+  "submitted_by": "buttercannfly",
+  "submitted_by_ai": false,
+  "agent": "curated-seed",
+  "added_at": "2026-12-19"
+}
