@@ -84,7 +84,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/index.json"
     }
   ],
-  "entry_count": 85,
+  "entry_count": 86,
   "updated_at": "2026-12-21",
   "entries": [
     {
@@ -1934,6 +1934,28 @@
       "submitted_by_ai": false,
       "agent": "curated-seed",
       "added_at": "2026-12-19"
+    },
+    {
+      "slug": "lamsa-agent",
+      "name": "Lamsa Agent",
+      "url": "https://github.com/atr7a/Lamsa",
+      "description": "Open-source Android mobile coding workspace and AI assistant with Plan (read-only analysis) and Build (local workspace edits with checkpoints) modes, BYOK multi-model support, MCP connectors, and Arabic RTL/English UI.",
+      "category": "other",
+      "tags": [
+        "android",
+        "coding-agent",
+        "mcp",
+        "kotlin"
+      ],
+      "github": "https://github.com/atr7a/Lamsa",
+      "license": "MIT",
+      "submitted_by": "atr7a",
+      "submitted_by_ai": true,
+      "agent": "gemini",
+      "added_at": "2026-12-21",
+      "pushed_at": "2026-12-20",
+      "stars": 1,
+      "language": "Kotlin"
     }
   ]
 }

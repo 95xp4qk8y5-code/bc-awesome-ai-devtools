@@ -4,7 +4,7 @@
 [![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
 [![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-devtools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-devtools/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-85-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/entries-86-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-devtools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-devtools)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
@@ -14,7 +14,7 @@
 
 **Searchable Web Directory:** [buttercannfly.github.io/awesome/ai-devtools/](https://buttercannfly.github.io/awesome/ai-devtools/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **85** live-verified entries · **85** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+**Catalog Health:** **86** live-verified entries · **86** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
 
 ---
 
@@ -81,7 +81,7 @@ gh issue create --repo buttercannfly/awesome-ai-devtools \
 | `rag-context-indexing` | RAG, Code Indexing &amp; Context Tools | 0 |
 | `evals-testing-observability` | Evals, Testing &amp; Observability | 0 |
 | `local-inference-infra` | Local Inference &amp; AI Infrastructure | 3 |
-| `other` | Other AI DevTools | 4 |
+| `other` | Other AI DevTools | 5 |
 
 ---
 
@@ -94,7 +94,7 @@ gh issue create --repo buttercannfly/awesome-ai-devtools \
 - [RAG, Code Indexing & Context Tools](#rag-code-indexing-context-tools) (0)
 - [Evals, Testing & Observability](#evals-testing-observability) (0)
 - [Local Inference & AI Infrastructure](#local-inference-ai-infrastructure) (3)
-- [Other AI DevTools](#other-ai-devtools) (4)
+- [Other AI DevTools](#other-ai-devtools) (5)
 
 ---
 
@@ -212,6 +212,7 @@ _No entries in this category yet. Submit a verified project with `"category": "e
 - [ohmygame](https://github.com/WhiteTowerAI/ohmygame) — The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas. Bring your own key. — `★6.5k` · `TypeScript` · `Apache-2.0` · `#ai-coding` `#ai-coding-agent` `#ai-game-design`
 - [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) — The Native Rust OpenCode Client for Developers — `★2.7k` · `Rust` · `MIT` · `#agentic-coding` `#ai` `#ai-coding`
 - [HolyClaude](https://github.com/CoderLuii/HolyClaude) — AI coding workstation: Claude Code + web UI + 8 AI CLIs + headless browser + 50+ tools — `★2.7k` · `JavaScript` · `MIT` · `#ai` `#ai-coding` `#anthropic`
+- [Lamsa Agent](https://github.com/atr7a/Lamsa) — Open-source Android mobile coding workspace and AI assistant with Plan (read-only analysis) and Build (local workspace edits with checkpoints) modes, BYOK multi-model support, MCP connectors, and Arabic RTL/English UI. — `★1` · `Kotlin` · `MIT` · `#android` `#coding-agent` `#mcp`
 
 ---
 
@@ -240,4 +241,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **85** · Updated: 2026-12-21_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **86** · Updated: 2026-12-21_
