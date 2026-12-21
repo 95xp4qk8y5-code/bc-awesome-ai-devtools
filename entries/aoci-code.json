@@ -10,9 +10,9 @@
     "ai-context"
   ],
   "github": "https://github.com/aoci-spec/aoci-code",
-  "stars": 3342,
+  "stars": 3379,
   "language": "Go",
-  "pushed_at": "2026-12-19",
+  "pushed_at": "2026-12-21",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
