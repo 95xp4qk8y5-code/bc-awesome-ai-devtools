@@ -4,7 +4,7 @@
 [![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
 [![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-devtools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-devtools/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-86-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/entries-87-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-devtools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-devtools)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
@@ -16,7 +16,7 @@
 
 **Searchable Web Directory:** [buttercannfly.github.io/awesome/ai-devtools/](https://buttercannfly.github.io/awesome/ai-devtools/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **86** live-verified entries · **86** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+**Catalog Health:** **87** live-verified entries · **87** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
 
 ---
 
@@ -74,6 +74,7 @@ gh issue create --repo buttercannfly/awesome-ai-devtools \
 
 ## 🆕 Recently Added
 
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Installable clinical and nutrition SKILL.md agent skills (npx skills add healthvietnam/healthvietnam.com), zero-auth Streamable HTTP Remote MCP with 12 read-only tools, 60 WHO Asia-Pacific calculators, and 52 quizzes. — `★6` · `CC-BY-4.0` · `#agent-skills` `#mcp` `#healthcare` · `2026-12-21`
 - [Lamsa Agent](https://github.com/atr7a/Lamsa) — Open-source Android mobile coding workspace and AI assistant with Plan (read-only analysis) and Build (local workspace edits with checkpoints) modes, BYOK multi-model support, MCP connectors, and Arabic RTL/English UI. — `★1` · `Kotlin` · `MIT` · `#android` `#coding-agent` `#mcp` · `2026-12-21`
 
 ---
@@ -84,7 +85,7 @@ gh issue create --repo buttercannfly/awesome-ai-devtools \
 | --- | --- | ---: |
 | `cli-coding-agents` | CLI &amp; Terminal Coding Agents | 66 |
 | `ide-extensions` | AI IDEs &amp; Editor Extensions | 6 |
-| `agent-skills-plugins` | Cross-Agent Skills &amp; Plugins | 4 |
+| `agent-skills-plugins` | Cross-Agent Skills &amp; Plugins | 5 |
 | `sdks-gateways` | LLM SDKs, Routers &amp; Gateways | 2 |
 | `rag-context-indexing` | RAG, Code Indexing &amp; Context Tools | 0 |
 | `evals-testing-observability` | Evals, Testing &amp; Observability | 0 |
@@ -97,7 +98,7 @@ gh issue create --repo buttercannfly/awesome-ai-devtools \
 
 - [CLI & Terminal Coding Agents](#cli-terminal-coding-agents) (66)
 - [AI IDEs & Editor Extensions](#ai-ides-editor-extensions) (6)
-- [Cross-Agent Skills & Plugins](#cross-agent-skills-plugins) (4)
+- [Cross-Agent Skills & Plugins](#cross-agent-skills-plugins) (5)
 - [LLM SDKs, Routers & Gateways](#llm-sdks-routers-gateways) (2)
 - [RAG, Code Indexing & Context Tools](#rag-code-indexing-context-tools) (0)
 - [Evals, Testing & Observability](#evals-testing-observability) (0)
@@ -194,6 +195,7 @@ gh issue create --repo buttercannfly/awesome-ai-devtools \
 - [Vibe Coding Toolkit](https://github.com/soumatheusgomes/vibe-coding-toolkit) — A curated, battle-tested AI-coding toolkit: Claude Code plugins, subagent orchestration, quality gates, and ready-to-copy prompts, extracted from real production use. — `★2.7k` · `JavaScript` · `MIT` · `#ai-agents` `#ai-coding` `#claude-code`
 - [Lanhu Mcp](https://github.com/dsphper/lanhu-mcp) — 需求分析效率提升 200%！全球首个为 AI 编程时代设计的团队协作 MCP 服务器，自动分析需求自动编写前后端代码，下载切图 — `★2.7k` · `Python` · `MIT` · `#ai` `#ai-agents` `#ai-coding`
 - [Open Cowork](https://github.com/OpenCoworkAI/open-cowork) — Open-source AI agent desktop app for Windows &amp; macOS. One-click install Claude Code, MCP tools, and Skills — with sandbox isolation, multi-model support, and Feishu/Slack integration. — `★2.3k` · `TypeScript` · `MIT` · `#ai-agent` `#ai-coding` `#ai-tools`
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Installable clinical and nutrition SKILL.md agent skills (npx skills add healthvietnam/healthvietnam.com), zero-auth Streamable HTTP Remote MCP with 12 read-only tools, 60 WHO Asia-Pacific calculators, and 52 quizzes. — `★6` · `CC-BY-4.0` · `#agent-skills` `#mcp` `#healthcare`
 
 ### LLM SDKs, Routers & Gateways
 
@@ -249,4 +251,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **86** · Updated: 2026-12-21_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **87** · Updated: 2026-12-21_
