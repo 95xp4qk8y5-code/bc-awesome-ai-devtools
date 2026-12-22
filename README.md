@@ -4,7 +4,7 @@
 [![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
 [![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-devtools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-devtools/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-88-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/entries-89-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-devtools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-devtools)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
@@ -16,7 +16,7 @@
 
 **Searchable Web Directory:** [buttercannfly.github.io/awesome/ai-devtools/](https://buttercannfly.github.io/awesome/ai-devtools/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **88** live-verified entries · **88** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+**Catalog Health:** **89** live-verified entries · **89** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
 
 ---
 
@@ -75,6 +75,7 @@ gh issue create --repo buttercannfly/awesome-ai-devtools \
 ## 🆕 Recently Added
 
 - [ai-panel](https://github.com/ai-dashboad/ai-panel) — MIT-licensed self-hosted AI API gateway in Go with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing. — `★60` · `Go` · `MIT` · `#gateway` `#llm` `#openai-compatible` · `2026-12-22`
+- [60db](https://60db.ai/) — Voice AI API for developers: streaming text to speech, speech to text with speaker labels, voice cloning and agent memory. Offers a REST API, WebSocket streaming, SDKs and an MCP server. — `★0` · `TypeScript` · `MIT` · [GitHub](https://github.com/60db-ai/mcp) · `#text-to-speech` `#speech-to-text` `#voice-api` · `2026-12-22`
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Installable clinical and nutrition SKILL.md agent skills (npx skills add healthvietnam/healthvietnam.com), zero-auth Streamable HTTP Remote MCP with 12 read-only tools, 60 WHO Asia-Pacific calculators, and 52 quizzes. — `★6` · `CC-BY-4.0` · `#agent-skills` `#mcp` `#healthcare` · `2026-12-21`
 - [Lamsa Agent](https://github.com/atr7a/Lamsa) — Open-source Android mobile coding workspace and AI assistant with Plan (read-only analysis) and Build (local workspace edits with checkpoints) modes, BYOK multi-model support, MCP connectors, and Arabic RTL/English UI. — `★1` · `Kotlin` · `MIT` · `#android` `#coding-agent` `#mcp` · `2026-12-21`
 
@@ -91,7 +92,7 @@ gh issue create --repo buttercannfly/awesome-ai-devtools \
 | `rag-context-indexing` | RAG, Code Indexing &amp; Context Tools | 0 |
 | `evals-testing-observability` | Evals, Testing &amp; Observability | 0 |
 | `local-inference-infra` | Local Inference &amp; AI Infrastructure | 3 |
-| `other` | Other AI DevTools | 5 |
+| `other` | Other AI DevTools | 6 |
 
 ---
 
@@ -104,7 +105,7 @@ gh issue create --repo buttercannfly/awesome-ai-devtools \
 - [RAG, Code Indexing & Context Tools](#rag-code-indexing-context-tools) (0)
 - [Evals, Testing & Observability](#evals-testing-observability) (0)
 - [Local Inference & AI Infrastructure](#local-inference-ai-infrastructure) (3)
-- [Other AI DevTools](#other-ai-devtools) (5)
+- [Other AI DevTools](#other-ai-devtools) (6)
 
 ---
 
@@ -225,6 +226,7 @@ _No entries in this category yet. Submit a verified project with `"category": "e
 - [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) — The Native Rust OpenCode Client for Developers — `★2.7k` · `Rust` · `MIT` · `#agentic-coding` `#ai` `#ai-coding`
 - [HolyClaude](https://github.com/CoderLuii/HolyClaude) — AI coding workstation: Claude Code + web UI + 8 AI CLIs + headless browser + 50+ tools — `★2.7k` · `JavaScript` · `MIT` · `#ai` `#ai-coding` `#anthropic`
 - [Lamsa Agent](https://github.com/atr7a/Lamsa) — Open-source Android mobile coding workspace and AI assistant with Plan (read-only analysis) and Build (local workspace edits with checkpoints) modes, BYOK multi-model support, MCP connectors, and Arabic RTL/English UI. — `★1` · `Kotlin` · `MIT` · `#android` `#coding-agent` `#mcp`
+- [60db](https://60db.ai/) — Voice AI API for developers: streaming text to speech, speech to text with speaker labels, voice cloning and agent memory. Offers a REST API, WebSocket streaming, SDKs and an MCP server. — `★0` · `TypeScript` · `MIT` · [GitHub](https://github.com/60db-ai/mcp) · `#text-to-speech` `#speech-to-text` `#voice-api`
 
 ---
 
@@ -253,4 +255,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **88** · Updated: 2026-12-22_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **89** · Updated: 2026-12-22_
