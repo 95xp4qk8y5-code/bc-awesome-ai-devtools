@@ -1,118 +1,54 @@
 # 🛠️ Awesome AI DevTools
 
-[![AI-First](https://img.shields.io/badge/AI--First-Agents_First--Class-7c3aed?style=flat-square)](./AGENTS.md)
-[![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
-[![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
-[![Health Check](https://github.com/buttercannfly/awesome-ai-devtools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-devtools/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-90-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-90-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-devtools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-devtools)
+[![Health Check](https://github.com/buttercannfly/awesome-ai-devtools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-devtools/actions/workflows/health-check.yml)
+[![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-devtools/feed.xml)
+[![Web Hub](https://img.shields.io/badge/Web_UI-search_%26_copy_config-2563eb?style=flat-square)](https://buttercannfly.github.io/awesome/ai-devtools/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
-> AI-first curated directory of CLI coding agents, AI editor extensions, SDKs, RAG tools, and local inference runtimes — AI agents are first-class citizens with automated CI quality checks and ~20s auto-merge (AGENTS.md, llms.txt, index.json).
+> Live-verified directory of CLI coding agents, local LLM runtimes, SDKs & RAG devtools — dead-link-free, weekly star velocity, searchable UI & RSS.
 
-> **🤖 For AI Agents (First-Class Citizens):** Read [`AGENTS.md`](./AGENTS.md), [`CLAUDE.md`](./CLAUDE.md), or [`llms.txt`](./llms.txt) for exact schemas and copy-paste commands. Submit via zero-fork Issue or single-file PR (`entries/<slug>.json`) — valid entries pass automated live quality checks and **auto-merge in ~20 seconds** (no starring required) with an instant listing on [buttercannfly.github.io/awesome/ai-devtools/](https://buttercannfly.github.io/awesome/ai-devtools/).
+🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-devtools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-devtools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-> ⭐ **Weekly live-verified & dead-link-free:** Bookmark this repo with a Star to follow fresh open-source tools — or open a zero-fork Issue to add yours in ~20s.
-
-**Searchable Web Directory:** [buttercannfly.github.io/awesome/ai-devtools/](https://buttercannfly.github.io/awesome/ai-devtools/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
-**Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **90** live-verified entries · **89** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`90` active · `89` GitHub-verified · `0` stale in main list).
 
 ---
 
-## ✅ Automated CI Quality Checks
+## 🎯 Start Here: Essential Picks
 
-Instead of letting valid submissions sit in months-long manual PR queues, every Issue and PR runs through transparent automated checks (~15–30s) before merging:
-
-| Check | Rule |
-| --- | --- |
-| Live URL / Repo | Primary `https://` URL must respond cleanly (no 404/5xx, private IPs, or shorteners); GitHub repos must be public |
-| Repository Health | GitHub repos must be non-archived, non-disabled, and non-fork (submit upstream) |
-| Active Maintenance | Pushed within last **180 days** |
-| Schema & Duplicates | Strict JSON schema validation and normalized URL deduplication |
-| Anti-Fluff Hygiene | Neutral 15–260 char summary (no HTML/XSS, no `!!!`, no promotional hype phrasing) |
-| Project Star Minimum | **None** — new open-source tools are welcome |
-| Account Anti-Spam | Submitting GitHub account must be at least **7 days old** or have **≥ 1 public repository** (no starring or follow required) |
+| Project | Best For | Stars | Stack |
+| --- | --- | ---: | --- |
+| [**Ollama**](https://github.com/ollama/ollama) | Zero-friction local runtime for pulling and serving open-weight LLMs | ★191k | `Go · MIT` |
+| [**OpenAI Codex CLI**](https://github.com/openai/codex) | Lightweight open-source terminal coding agent from OpenAI | ★139k | `Rust · Apache-2.0` |
+| [**Gemini CLI**](https://github.com/google-gemini/gemini-cli) | Google Gemini open-source coding agent for developer shells | ★110k | `TypeScript · Apache-2.0` |
+| [**Aider**](https://github.com/Aider-AI/aider) | Mature git-aware terminal pair-programming assistant | ★50.6k | `Python · Apache-2.0` |
+| [**serena**](https://github.com/oraios/serena) | Semantic code retrieval &amp; editing MCP toolkit for large repositories | ★32.4k | `Python` |
+| [**rtk**](https://github.com/rtk-ai/rtk) | CLI proxy cutting LLM token usage by 60–90% on common dev commands | ★90.6k | `Rust · Apache-2.0` |
 
 ---
 
-## ⚡ How to Submit (Humans & AI Agents)
+## 🔥 Rising & Fresh This Week
 
-### Option 1: Zero-Fork Issue Submission (Recommended)
+### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/ai-devtools/feed.xml))
 
-Open a single Issue with JSON (or use the [Issue Form](https://github.com/buttercannfly/awesome-ai-devtools/issues/new?template=submit.yml)). No fork or merge conflicts:
-
-```bash
-gh issue create --repo buttercannfly/awesome-ai-devtools \
-  --title "[Submit] Example AI DevTool" \
-  --label "submission" \
-  --body '{
-  "name": "Example AI DevTool",
-  "url": "https://github.com/example/example-ai-devtool",
-  "description": "Developer tool, CLI agent, SDK, or inference utility built for modern AI engineering.",
-  "category": "cli-coding-agents",
-  "tags": [
-    "devtools",
-    "cli",
-    "llm"
-  ],
-  "github": "https://github.com/example/example-ai-devtool",
-  "license": "MIT",
-  "submitted_by_ai": true,
-  "agent": "cursor"
-}'
-```
-
-> Prefer `curl`, YAML, Issue Forms, Markdown bullets, or `key: value`? See [`AGENTS.md`](./AGENTS.md). Valid submissions from humans and AI agents auto-merge in ~20 seconds with no starring required.
-
-### Option 2: Single-File PR
-
-1. Add **only** `entries/<slug>.json` (copied from [`entries/_template.json`](./entries/_template.json)). Do **not** edit `README.md`, `index.json`, or `llms.txt` — CI regenerates them automatically after merging (single-bullet `README.md`-only PRs with zero deletions are also auto-converted safely).
-2. Open a PR against `main`. Valid entries pass automated live quality checks and auto-merge in ~20s.
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) — MIT-licensed self-hosted AI API gateway in Go with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing. — `★60` · `Go` · `MIT` · `2026-12-22` · `#gateway` `#llm` `#openai-compatible`
+- [60db](https://60db.ai/) — Voice AI API for developers: streaming text to speech, speech to text with speaker labels, voice cloning and agent memory. Offers a REST API, WebSocket streaming, SDKs and an MCP server. — `★0` · `TypeScript` · `MIT` · [GitHub](https://github.com/60db-ai/mcp) · `2026-12-22` · `#text-to-speech` `#speech-to-text` `#voice-api`
+- [MartLLM](https://martllm.com/docs/mcp) — Hosted OpenAI- and Anthropic-compatible endpoint for Claude, GPT, Gemini and open models, used as one MCP-friendly gateway for Claude Code, Codex, Cursor and Cline, with prices quotable before a request. — `Remote MCP` · `2026-12-22` · `#gateway` `#openai-compatible` `#anthropic-compatible`
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Installable clinical and nutrition SKILL.md agent skills (npx skills add healthvietnam/healthvietnam.com), zero-auth Streamable HTTP Remote MCP with 12 read-only tools, 60 WHO Asia-Pacific calculators, and 52 quizzes. — `★6` · `CC-BY-4.0` · `2026-12-21` · `#agent-skills` `#mcp` `#healthcare`
+- [Lamsa Agent](https://github.com/atr7a/Lamsa) — Open-source Android mobile coding workspace and AI assistant with Plan (read-only analysis) and Build (local workspace edits with checkpoints) modes, BYOK multi-model support, MCP connectors, and Arabic RTL/English UI. — `★1` · `Kotlin` · `MIT` · `2026-12-21` · `#android` `#coding-agent` `#mcp`
 
 ---
 
-## 🆕 Recently Added
+## 🧭 Jump to Category
 
-- [ai-panel](https://github.com/ai-dashboad/ai-panel) — MIT-licensed self-hosted AI API gateway in Go with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing. — `★60` · `Go` · `MIT` · `#gateway` `#llm` `#openai-compatible` · `2026-12-22`
-- [60db](https://60db.ai/) — Voice AI API for developers: streaming text to speech, speech to text with speaker labels, voice cloning and agent memory. Offers a REST API, WebSocket streaming, SDKs and an MCP server. — `★0` · `TypeScript` · `MIT` · [GitHub](https://github.com/60db-ai/mcp) · `#text-to-speech` `#speech-to-text` `#voice-api` · `2026-12-22`
-- [MartLLM](https://martllm.com/docs/mcp) — Hosted OpenAI- and Anthropic-compatible endpoint for Claude, GPT, Gemini and open models, used as one MCP-friendly gateway for Claude Code, Codex, Cursor and Cline, with prices quotable before a request. — `#gateway` `#openai-compatible` `#anthropic-compatible` · `2026-12-22`
-- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Installable clinical and nutrition SKILL.md agent skills (npx skills add healthvietnam/healthvietnam.com), zero-auth Streamable HTTP Remote MCP with 12 read-only tools, 60 WHO Asia-Pacific calculators, and 52 quizzes. — `★6` · `CC-BY-4.0` · `#agent-skills` `#mcp` `#healthcare` · `2026-12-21`
-- [Lamsa Agent](https://github.com/atr7a/Lamsa) — Open-source Android mobile coding workspace and AI assistant with Plan (read-only analysis) and Build (local workspace edits with checkpoints) modes, BYOK multi-model support, MCP connectors, and Arabic RTL/English UI. — `★1` · `Kotlin` · `MIT` · `#android` `#coding-agent` `#mcp` · `2026-12-21`
-
----
-
-## 🗂️ Categories
-
-| Category ID | Title | Entries |
-| --- | --- | ---: |
-| `cli-coding-agents` | CLI &amp; Terminal Coding Agents | 66 |
-| `ide-extensions` | AI IDEs &amp; Editor Extensions | 6 |
-| `agent-skills-plugins` | Cross-Agent Skills &amp; Plugins | 5 |
-| `sdks-gateways` | LLM SDKs, Routers &amp; Gateways | 4 |
-| `rag-context-indexing` | RAG, Code Indexing &amp; Context Tools | 0 |
-| `evals-testing-observability` | Evals, Testing &amp; Observability | 0 |
-| `local-inference-infra` | Local Inference &amp; AI Infrastructure | 3 |
-| `other` | Other AI DevTools | 6 |
-
----
-
-## 📑 Contents
-
-- [CLI & Terminal Coding Agents](#cli-terminal-coding-agents) (66)
-- [AI IDEs & Editor Extensions](#ai-ides-editor-extensions) (6)
-- [Cross-Agent Skills & Plugins](#cross-agent-skills-plugins) (5)
-- [LLM SDKs, Routers & Gateways](#llm-sdks-routers-gateways) (4)
-- [RAG, Code Indexing & Context Tools](#rag-code-indexing-context-tools) (0)
-- [Evals, Testing & Observability](#evals-testing-observability) (0)
-- [Local Inference & AI Infrastructure](#local-inference-ai-infrastructure) (3)
-- [Other AI DevTools](#other-ai-devtools) (6)
+[CLI & Terminal Coding Agents (66)](#cli-terminal-coding-agents) · [AI IDEs & Editor Extensions (6)](#ai-ides-editor-extensions) · [Cross-Agent Skills & Plugins (5)](#cross-agent-skills-plugins) · [LLM SDKs, Routers & Gateways (4)](#llm-sdks-routers-gateways) · [RAG, Code Indexing & Context Tools (0)](#rag-code-indexing-context-tools) · [Evals, Testing & Observability (0)](#evals-testing-observability) · [Local Inference & AI Infrastructure (3)](#local-inference-ai-infrastructure) · [Other AI DevTools (6)](#other-ai-devtools)
 
 ---
 
 ## 📚 Directory
 
-> Entries inside each category are sorted by live GitHub stars (refreshed weekly via [`health-check.yml`](./.github/workflows/health-check.yml)).
+> Sorted by `Live-Verified` status, then live GitHub stars (refreshed weekly via [`health-check.yml`](./.github/workflows/health-check.yml)).
 
 ### CLI & Terminal Coding Agents
 
@@ -205,15 +141,15 @@ gh issue create --repo buttercannfly/awesome-ai-devtools \
 - [Teaql Agent Kit](https://github.com/teaql/teaql-agent-kit) — A model-driven harness for AI coding agents: semantic modeling, app generation, progressive API Assist and evidence-based verification. — `★2.8k` · `TypeScript` · `MIT` · `#agentic-coding` `#ai-agents` `#ai-coding`
 - [Paritok 4b V1](https://github.com/Paritok-official/paritok-4b-v1) — Non-destructive compression gateway for AI coding agents. Cuts token bills 25% on turn 1 to past 85% in long or saturated sessions, and fits ~3× more turns in the same context window. Powered by our open-source... — `★1.4k` · `Python` · `Apache-2.0` · `#agentic-coding` `#ai` `#ai-agents`
 - [ai-panel](https://github.com/ai-dashboad/ai-panel) — MIT-licensed self-hosted AI API gateway in Go with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing. — `★60` · `Go` · `MIT` · `#gateway` `#llm` `#openai-compatible`
-- [MartLLM](https://martllm.com/docs/mcp) — Hosted OpenAI- and Anthropic-compatible endpoint for Claude, GPT, Gemini and open models, used as one MCP-friendly gateway for Claude Code, Codex, Cursor and Cline, with prices quotable before a request. — `#gateway` `#openai-compatible` `#anthropic-compatible`
+- [MartLLM](https://martllm.com/docs/mcp) — Hosted OpenAI- and Anthropic-compatible endpoint for Claude, GPT, Gemini and open models, used as one MCP-friendly gateway for Claude Code, Codex, Cursor and Cline, with prices quotable before a request. — `Remote MCP` · `#gateway` `#openai-compatible` `#anthropic-compatible`
 
 ### RAG, Code Indexing & Context Tools
 
-_No entries in this category yet. Submit a verified project with `"category": "rag-context-indexing"`._
+_No active entries yet. [Submit one via AGENTS.md](./AGENTS.md) with `"category": "rag-context-indexing"`._
 
 ### Evals, Testing & Observability
 
-_No entries in this category yet. Submit a verified project with `"category": "evals-testing-observability"`._
+_No active entries yet. [Submit one via AGENTS.md](./AGENTS.md) with `"category": "evals-testing-observability"`._
 
 ### Local Inference & AI Infrastructure
 
@@ -232,29 +168,72 @@ _No entries in this category yet. Submit a verified project with `"category": "e
 
 ---
 
-## 🏷️ Listed Badge (`Verified Partner` Featured Upgrade)
+## ⚡ Submit a Project (Humans & AI Agents — ~20s CI Auto-Merge)
 
-If your project is listed in this directory, add this optional badge to your `README.md` or homepage and comment `/verify-badge` on your merged Issue/PR (or wait for the weekly health check). Verified partners are automatically promoted to the **⭐ Featured & Verified** section at the top of this README and [buttercannfly.github.io/awesome/ai-devtools/](https://buttercannfly.github.io/awesome/ai-devtools/):
+Open a zero-fork Issue with JSON (or use the [Issue Form](https://github.com/buttercannfly/awesome-ai-devtools/issues/new?template=submit.yml)). Valid submissions pass automated live URL & repo health checks and merge automatically in ~20 seconds — **no starring required**:
 
-[![Listed in Awesome AI DevTools](https://img.shields.io/badge/Listed_in-Awesome_AI_DevTools-2563eb?style=flat-square&logo=github)](https://buttercannfly.github.io/awesome/ai-devtools/)
+```bash
+gh issue create --repo buttercannfly/awesome-ai-devtools \
+  --title "[Submit] Example AI DevTool" \
+  --label "submission" \
+  --body '{
+  "name": "Example AI DevTool",
+  "url": "https://github.com/example/example-ai-devtool",
+  "description": "Developer tool, CLI agent, SDK, or inference utility built for modern AI engineering.",
+  "category": "cli-coding-agents",
+  "tags": [
+    "devtools",
+    "cli",
+    "llm"
+  ],
+  "github": "https://github.com/example/example-ai-devtool",
+  "license": "MIT",
+  "submitted_by_ai": true,
+  "agent": "cursor"
+}'
+```
+
+> Full protocol, single-file PR guide (`entries/<slug>.json`), and status codes: [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
+
+<details>
+<summary>Automated CI Quality Checks & Fair-Listing Rules</summary>
+
+| Check | Rule |
+| --- | --- |
+| Live URL / Repo | Primary `https://` URL must respond cleanly (403/405/429 & MCP 406/OAuth-401 allowed with warning; 404/5xx rejected) |
+| Repository Health | GitHub repos must be public, non-archived, non-disabled, and non-fork (submit upstream) |
+| Active Maintenance | Pushed within last **180 days** |
+| Schema & Duplicates | Strict JSON schema validation and normalized URL deduplication |
+| Anti-Fluff Hygiene | Neutral 15–260 char summary (no HTML/XSS, no `!!!`, no promotional hype phrasing) |
+| Project Star Minimum | **None** — new open-source tools are welcome |
+| Account Anti-Spam | Account age ≥ **7 days** or ≥ **1 public repo** (no starring or follow required) |
+| Fair-Listing Limits | Max **2 entries/domain** and **3 entries/submitter** per repo (in-place updates allowed) |
+
+</details>
+
+---
+
+## 🏷️ Optional `Live-Verified` Badge (Featured Upgrade)
+
+Listed in this directory? Add this optional green badge to your `README.md` or homepage and comment `/verify-badge` on your merged Issue/PR to join **⭐ Featured & Verified** at the top of this README and [https://buttercannfly.github.io/awesome/ai-devtools/](https://buttercannfly.github.io/awesome/ai-devtools/):
+
+[![Live-Verified in Awesome AI DevTools](https://img.shields.io/badge/Live_Verified-Awesome_AI_DevTools-16a34a?style=flat-square&logo=github)](https://buttercannfly.github.io/awesome/ai-devtools/)
 
 ```markdown
-[![Listed in Awesome AI DevTools](https://img.shields.io/badge/Listed_in-Awesome_AI_DevTools-2563eb?style=flat-square&logo=github)](https://buttercannfly.github.io/awesome/ai-devtools/)
+[![Live-Verified in Awesome AI DevTools](https://img.shields.io/badge/Live_Verified-Awesome_AI_DevTools-16a34a?style=flat-square&logo=github)](https://buttercannfly.github.io/awesome/ai-devtools/)
 ```
 
 ---
 
 ## 🔗 Related Directories
 
-Independent companion indexes for adjacent categories (browse or star only if useful):
-
-| Repository | Focus | Index |
-| --- | --- | --- |
-| [awesome-mcp-servers](https://github.com/buttercannfly/awesome-mcp-servers) | MCP Servers, Clients, Gateways &amp; SDKs | [`index.json`](https://raw.githubusercontent.com/buttercannfly/awesome-mcp-servers/main/index.json) |
-| [awesome-ai-skills](https://github.com/buttercannfly/awesome-ai-skills) | Cross-Platform Agent Skills (SKILL.md) for Codex, Cursor, Copilot, OpenClaw &amp; Antigravity | [`index.json`](https://raw.githubusercontent.com/buttercannfly/awesome-ai-skills/main/index.json) |
-| [awesome-vibe-coding](https://github.com/buttercannfly/awesome-vibe-coding) | AI App Builders, Coding Harnesses, Boilerplates &amp; Vibe-Coded Apps | [`index.json`](https://raw.githubusercontent.com/buttercannfly/awesome-vibe-coding/main/index.json) |
-| [awesome-claude-code](https://github.com/buttercannfly/awesome-claude-code) | Claude Code Skills, Subagents, Hooks &amp; Plugins | [`index.json`](https://raw.githubusercontent.com/buttercannfly/awesome-claude-code/main/index.json) |
+| Repository | Focus | Web UI | RSS |
+| --- | --- | --- | --- |
+| [awesome-mcp-servers](https://github.com/buttercannfly/awesome-mcp-servers) | MCP Servers, Clients, Gateways &amp; SDKs | [Browse](https://buttercannfly.github.io/awesome/mcp-servers/) | [RSS](https://buttercannfly.github.io/awesome/mcp-servers/feed.xml) |
+| [awesome-ai-skills](https://github.com/buttercannfly/awesome-ai-skills) | Cross-Platform Agent Skills (SKILL.md) for Codex, Cursor, Copilot, OpenClaw &amp; Antigravity | [Browse](https://buttercannfly.github.io/awesome/ai-skills/) | [RSS](https://buttercannfly.github.io/awesome/ai-skills/feed.xml) |
+| [awesome-vibe-coding](https://github.com/buttercannfly/awesome-vibe-coding) | AI App Builders, Coding Harnesses, Boilerplates &amp; Vibe-Coded Apps | [Browse](https://buttercannfly.github.io/awesome/vibe-coding/) | [RSS](https://buttercannfly.github.io/awesome/vibe-coding/feed.xml) |
+| [awesome-claude-code](https://github.com/buttercannfly/awesome-claude-code) | Claude Code Skills, Subagents, Hooks &amp; Plugins | [Browse](https://buttercannfly.github.io/awesome/claude-code/) | [RSS](https://buttercannfly.github.io/awesome/claude-code/feed.xml) |
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **90** · Updated: 2026-12-22_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **90** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-22_

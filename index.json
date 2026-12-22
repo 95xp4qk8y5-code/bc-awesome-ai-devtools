@@ -2,14 +2,46 @@
   "protocol": "ai-awesome/v1.2",
   "repo": "buttercannfly/awesome-ai-devtools",
   "title": "Awesome AI DevTools",
-  "tagline": "AI-first curated directory of CLI coding agents, AI editor extensions, SDKs, RAG tools, and local inference runtimes — AI agents are first-class citizens with automated CI quality checks and ~20s auto-merge (AGENTS.md, llms.txt, index.json).",
+  "tagline": "Live-verified directory of CLI coding agents, local LLM runtimes, SDKs & RAG devtools — dead-link-free, weekly star velocity, searchable UI & RSS.",
+  "consumer_tagline": "Live-verified directory of CLI coding agents, local LLM runtimes, SDKs & RAG devtools — dead-link-free, weekly star velocity, searchable UI & RSS.",
+  "flagship": false,
+  "starter_picks": [
+    {
+      "slug": "ollama",
+      "why": "Zero-friction local runtime for pulling and serving open-weight LLMs"
+    },
+    {
+      "slug": "openai-codex",
+      "why": "Lightweight open-source terminal coding agent from OpenAI"
+    },
+    {
+      "slug": "gemini-cli",
+      "why": "Google Gemini open-source coding agent for developer shells"
+    },
+    {
+      "slug": "aider",
+      "why": "Mature git-aware terminal pair-programming assistant"
+    },
+    {
+      "slug": "serena",
+      "why": "Semantic code retrieval & editing MCP toolkit for large repositories"
+    },
+    {
+      "slug": "rtk",
+      "why": "CLI proxy cutting LLM token usage by 60–90% on common dev commands"
+    }
+  ],
   "web_url": "https://buttercannfly.github.io/awesome/ai-devtools/",
+  "feed_url": "https://buttercannfly.github.io/awesome/ai-devtools/feed.xml",
+  "remote_mcp_url": "https://awesome-directory-mcp.aipexassistant.workers.dev/mcp",
   "admission_policy": {
     "automated_quality_checks": true,
     "live_url_check": true,
     "reject_archived_and_forks": true,
     "require_mcp_signal": false,
     "max_inactive_days": 180,
+    "max_entries_per_domain": 2,
+    "max_entries_per_author": 3,
     "min_project_stars": 0,
     "star_required": false,
     "account_anti_spam_check": "age_days >= 7 or public_repos >= 1",
