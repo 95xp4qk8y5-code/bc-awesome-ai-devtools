@@ -1,0 +1,21 @@
+{
+  "name": "ai-panel",
+  "url": "https://github.com/ai-dashboad/ai-panel",
+  "description": "MIT-licensed self-hosted AI API gateway in Go with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing.",
+  "category": "sdks-gateways",
+  "tags": [
+    "gateway",
+    "llm",
+    "openai-compatible",
+    "self-hosted",
+    "go"
+  ],
+  "github": "https://github.com/ai-dashboad/ai-panel",
+  "license": "MIT",
+  "submitted_by": "charliewwdev",
+  "submitted_by_ai": false,
+  "added_at": "2026-12-22",
+  "pushed_at": "2026-12-19",
+  "stars": 60,
+  "language": "Go"
+}

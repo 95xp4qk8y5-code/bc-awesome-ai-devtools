@@ -4,7 +4,7 @@
 [![Auto-Merge](https://img.shields.io/badge/Auto--Merge-~20s_CI-16a34a?style=flat-square)](./AGENTS.md)
 [![Protocol](https://img.shields.io/badge/protocol-ai--awesome%2Fv1.2-4f46e5?style=flat-square)](./AGENTS.md)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-devtools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-devtools/actions/workflows/health-check.yml)
-[![Entries](https://img.shields.io/badge/entries-87-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/entries-88-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-devtools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-devtools)
 [![License: MIT](https://img.shields.io/badge/license-MIT-gray?style=flat-square)](./LICENSE)
 
@@ -16,7 +16,7 @@
 
 **Searchable Web Directory:** [buttercannfly.github.io/awesome/ai-devtools/](https://buttercannfly.github.io/awesome/ai-devtools/) · [All 11 Directories](https://buttercannfly.github.io/awesome/)
 **Machine-Readable Files:** [`AGENTS.md`](./AGENTS.md) · [`CLAUDE.md`](./CLAUDE.md) · [`llms.txt`](./llms.txt) · [`index.json`](./index.json) · [`submit.schema.json`](./submit.schema.json)
-**Catalog Health:** **87** live-verified entries · **87** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
+**Catalog Health:** **88** live-verified entries · **88** with auto-refreshed GitHub metadata · Weekly CI refresh every Monday
 
 ---
 
@@ -74,6 +74,7 @@ gh issue create --repo buttercannfly/awesome-ai-devtools \
 
 ## 🆕 Recently Added
 
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) — MIT-licensed self-hosted AI API gateway in Go with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing. — `★60` · `Go` · `MIT` · `#gateway` `#llm` `#openai-compatible` · `2026-12-22`
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Installable clinical and nutrition SKILL.md agent skills (npx skills add healthvietnam/healthvietnam.com), zero-auth Streamable HTTP Remote MCP with 12 read-only tools, 60 WHO Asia-Pacific calculators, and 52 quizzes. — `★6` · `CC-BY-4.0` · `#agent-skills` `#mcp` `#healthcare` · `2026-12-21`
 - [Lamsa Agent](https://github.com/atr7a/Lamsa) — Open-source Android mobile coding workspace and AI assistant with Plan (read-only analysis) and Build (local workspace edits with checkpoints) modes, BYOK multi-model support, MCP connectors, and Arabic RTL/English UI. — `★1` · `Kotlin` · `MIT` · `#android` `#coding-agent` `#mcp` · `2026-12-21`
 
@@ -86,7 +87,7 @@ gh issue create --repo buttercannfly/awesome-ai-devtools \
 | `cli-coding-agents` | CLI &amp; Terminal Coding Agents | 66 |
 | `ide-extensions` | AI IDEs &amp; Editor Extensions | 6 |
 | `agent-skills-plugins` | Cross-Agent Skills &amp; Plugins | 5 |
-| `sdks-gateways` | LLM SDKs, Routers &amp; Gateways | 2 |
+| `sdks-gateways` | LLM SDKs, Routers &amp; Gateways | 3 |
 | `rag-context-indexing` | RAG, Code Indexing &amp; Context Tools | 0 |
 | `evals-testing-observability` | Evals, Testing &amp; Observability | 0 |
 | `local-inference-infra` | Local Inference &amp; AI Infrastructure | 3 |
@@ -99,7 +100,7 @@ gh issue create --repo buttercannfly/awesome-ai-devtools \
 - [CLI & Terminal Coding Agents](#cli-terminal-coding-agents) (66)
 - [AI IDEs & Editor Extensions](#ai-ides-editor-extensions) (6)
 - [Cross-Agent Skills & Plugins](#cross-agent-skills-plugins) (5)
-- [LLM SDKs, Routers & Gateways](#llm-sdks-routers-gateways) (2)
+- [LLM SDKs, Routers & Gateways](#llm-sdks-routers-gateways) (3)
 - [RAG, Code Indexing & Context Tools](#rag-code-indexing-context-tools) (0)
 - [Evals, Testing & Observability](#evals-testing-observability) (0)
 - [Local Inference & AI Infrastructure](#local-inference-ai-infrastructure) (3)
@@ -201,6 +202,7 @@ gh issue create --repo buttercannfly/awesome-ai-devtools \
 
 - [Teaql Agent Kit](https://github.com/teaql/teaql-agent-kit) — A model-driven harness for AI coding agents: semantic modeling, app generation, progressive API Assist and evidence-based verification. — `★2.8k` · `TypeScript` · `MIT` · `#agentic-coding` `#ai-agents` `#ai-coding`
 - [Paritok 4b V1](https://github.com/Paritok-official/paritok-4b-v1) — Non-destructive compression gateway for AI coding agents. Cuts token bills 25% on turn 1 to past 85% in long or saturated sessions, and fits ~3× more turns in the same context window. Powered by our open-source... — `★1.4k` · `Python` · `Apache-2.0` · `#agentic-coding` `#ai` `#ai-agents`
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) — MIT-licensed self-hosted AI API gateway in Go with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing. — `★60` · `Go` · `MIT` · `#gateway` `#llm` `#openai-compatible`
 
 ### RAG, Code Indexing & Context Tools
 
@@ -251,4 +253,4 @@ Independent companion indexes for adjacent categories (browse or star only if us
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **87** · Updated: 2026-12-21_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Total entries: **88** · Updated: 2026-12-22_
