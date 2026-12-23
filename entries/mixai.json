@@ -1,0 +1,10 @@
+{
+  "name": "MixAI",
+  "url": "https://imixai.xyz/",
+  "description": "Hosted model gateway with OpenAI and Anthropic request formats and a public catalog of endpoint support and pricing by routing group.",
+  "category": "sdks-gateways",
+  "tags": ["gateway", "openai-compatible", "anthropic-compatible"],
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "codex"
+}
