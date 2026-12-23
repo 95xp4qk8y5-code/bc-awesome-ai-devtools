@@ -1,0 +1,15 @@
+{
+  "name": "Autotouch AI MCP",
+  "url": "https://www.autotouch.ai/docs",
+  "description": "Official hosted Connected Apps MCP server and REST API SDK for Autotouch AI. Gives AI agents tools for B2B research tables, verified contact enrichment, multichannel outreach sequences, and Attio/HubSpot sync.",
+  "category": "sdks-gateways",
+  "tags": [
+    "mcp",
+    "sdk",
+    "sales",
+    "crm",
+    "api"
+  ],
+  "github": "https://github.com/Autotouch-AI/autotouch-mcp",
+  "affiliation": true
+}
