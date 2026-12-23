@@ -25,7 +25,7 @@ cli-coding-agents, ide-extensions, agent-skills-plugins, sdks-gateways, rag-cont
 - Remote MCP Server: https://awesome-directory-mcp.aipexassistant.workers.dev/mcp
 - AGENTS.md: https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/AGENTS.md
 - Schema: https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/submit.schema.json
-- Complete JSON Index (91 active entries): https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json
+- Complete JSON Index (92 active entries): https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json
 - Entry Template: https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/entries/_template.json
 
 ## Related Directories
@@ -34,7 +34,7 @@ cli-coding-agents, ide-extensions, agent-skills-plugins, sdks-gateways, rag-cont
 - https://github.com/buttercannfly/awesome-vibe-coding — AI App Builders, Coding Harnesses, Boilerplates & Vibe-Coded Apps
 - https://github.com/buttercannfly/awesome-claude-code — Claude Code Skills, Subagents, Hooks & Plugins
 
-## Top Active Entries (60 / 91)
+## Top Active Entries (60 / 92)
 - [Ollama](https://github.com/ollama/ollama) [★191k] (local-inference-infra): Local runtime for pulling, configuring, and serving open-weight LLMs with a clean CLI and REST API.
 - [OpenAI Codex CLI](https://github.com/openai/codex) [★139k] (cli-coding-agents): Lightweight coding agent from OpenAI that runs directly in your terminal to read, edit, and execute code.
 - [Gemini CLI](https://github.com/google-gemini/gemini-cli) [★110k] (cli-coding-agents): Open-source terminal AI agent bringing Google Gemini directly into developer shells with built-in tools and MCP support.
@@ -96,4 +96,4 @@ cli-coding-agents, ide-extensions, agent-skills-plugins, sdks-gateways, rag-cont
 - [meridian](https://github.com/rynfar/meridian) [★2.2k] (cli-coding-agents): Use Claude and Antigravity with Pi, OpenCode and other coding clients. Local API bridge, usage dashboard and Mac app. Antigravity preview available in 1.74.0.
 - [qualitylayer](https://github.com/maxritter/qualitylayer) [★2.2k] (cli-coding-agents): Plan, implement and verify software with your favorite coding agents. Work in the App or browser, or in your own terminal, IDE or agent app.
 
-_(Showing top 60 of 91 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json for the complete catalog.)_
+_(Showing top 60 of 92 active entries by stars. Fetch https://raw.githubusercontent.com/buttercannfly/awesome-ai-devtools/main/index.json for the complete catalog.)_
