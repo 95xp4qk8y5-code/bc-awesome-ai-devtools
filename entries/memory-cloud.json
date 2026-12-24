@@ -1,0 +1,21 @@
+{
+  "name": "Memory Cloud",
+  "url": "https://github.com/DomiAi2026/memory-cloud",
+  "description": "Cloud memory layer shared across AI Agents such as Claude Code, Codex and Cursor, through a stdio MCP server, CLI and host adapters, so context saved in one Agent can be recalled in another.",
+  "category": "rag-context-indexing",
+  "tags": [
+    "memory",
+    "mcp",
+    "coding-agents",
+    "context"
+  ],
+  "github": "https://github.com/DomiAi2026/memory-cloud",
+  "affiliation": true,
+  "submitted_by": "DomiAi2026",
+  "submitted_by_ai": true,
+  "added_at": "2026-12-24",
+  "pushed_at": "2026-12-19",
+  "stars": 0,
+  "language": "TypeScript",
+  "license": "Apache-2.0"
+}
