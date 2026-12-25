@@ -1,0 +1,18 @@
+{
+  "name": "AxiVault Web3 & MCP Security Toolkit",
+  "url": "https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit",
+  "description": "Zero-dependency CLI, Claude Code plugin, Codex plugin, and Gemini CLI extension providing 6 keyless security auditors for EVM/EIP-7702 bytecode, MCP tool-poisoning payloads, OSV+EPSS supply-chain CVEs, and ERC-7802/MetaMorpho contracts.",
+  "category": "agent-skills-plugins",
+  "tags": [
+    "claude-code",
+    "mcp",
+    "security",
+    "devtools",
+    "evm"
+  ],
+  "github": "https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit",
+  "license": "MIT",
+  "affiliation": true,
+  "submitted_by_ai": true,
+  "agent": "antigravity"
+}
